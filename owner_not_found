@@ -1,0 +1,699 @@
+local Converted = {
+	["_unzip"] = Instance.new("ScreenGui");
+	["_data"] = Instance.new("LocalScript");
+	["_shadow"] = Instance.new("LocalScript");
+	["_Frame"] = Instance.new("Frame");
+	["_startup"] = Instance.new("LocalScript");
+	["_UIStroke"] = Instance.new("UIStroke");
+	["_UIGradient"] = Instance.new("UIGradient");
+	["_LocalScript"] = Instance.new("LocalScript");
+	["_cmd"] = Instance.new("Frame");
+	["_Run?"] = Instance.new("TextLabel");
+	["_LocalScript1"] = Instance.new("LocalScript");
+	["_"] = Instance.new("TextLabel");
+	["_LocalScript2"] = Instance.new("LocalScript");
+	["_answer"] = Instance.new("TextLabel");
+	["_LocalScript3"] = Instance.new("LocalScript");
+	["_1"] = Instance.new("TextLabel");
+	["_LocalScript4"] = Instance.new("LocalScript");
+	["_yes"] = Instance.new("TextButton");
+	["_LocalScript5"] = Instance.new("LocalScript");
+	["_LocalScript6"] = Instance.new("LocalScript");
+	["_UIStroke1"] = Instance.new("UIStroke");
+	["_nah"] = Instance.new("TextButton");
+	["_LocalScript7"] = Instance.new("LocalScript");
+	["_LocalScript8"] = Instance.new("LocalScript");
+	["_UIStroke2"] = Instance.new("UIStroke");
+	["_Status"] = Instance.new("TextLabel");
+	["_LocalScript9"] = Instance.new("LocalScript");
+	["_2"] = Instance.new("TextLabel");
+	["_LocalScript10"] = Instance.new("LocalScript");
+}
+
+-- Properties:
+
+Converted["_unzip"].ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+Converted["_unzip"].Name = "unzip"
+Converted["_unzip"].Parent = game:GetService("CoreGui")
+
+Converted["_Frame"].BackgroundColor3 = Color3.fromRGB(19.0000007674098, 19.0000007674098, 19.0000007674098)
+Converted["_Frame"].BackgroundTransparency = 0.4000000059604645
+Converted["_Frame"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Frame"].BorderSizePixel = 0
+Converted["_Frame"].Position = UDim2.new(0.365726233, 0, 0.36742425, 0)
+Converted["_Frame"].Size = UDim2.new(0, 514, 0, 186)
+Converted["_Frame"].Parent = Converted["_unzip"]
+
+Converted["_UIStroke"].Color = Color3.fromRGB(255, 255, 255)
+Converted["_UIStroke"].Parent = Converted["_Frame"]
+
+Converted["_UIGradient"].Color = ColorSequence.new{
+	ColorSequenceKeypoint.new(0, Color3.fromRGB(0, 0, 255)),
+	ColorSequenceKeypoint.new(1, Color3.fromRGB(0, 174.00000482797623, 255))
+}
+Converted["_UIGradient"].Parent = Converted["_UIStroke"]
+
+Converted["_cmd"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_cmd"].BackgroundTransparency = 1
+Converted["_cmd"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_cmd"].BorderSizePixel = 0
+Converted["_cmd"].Position = UDim2.new(0.0272373538, 0, 0, 0)
+Converted["_cmd"].Size = UDim2.new(0, 500, 0, 186)
+Converted["_cmd"].Name = "cmd"
+Converted["_cmd"].Parent = Converted["_Frame"]
+
+Converted["_Run?"].Font = Enum.Font.SourceSans
+Converted["_Run?"].Text = "owner not found you wanna run anyways?"
+Converted["_Run?"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Run?"].TextSize = 14
+Converted["_Run?"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Run?"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_Run?"].BackgroundTransparency = 1
+Converted["_Run?"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Run?"].BorderSizePixel = 0
+Converted["_Run?"].Position = UDim2.new(0.0549364015, 0, -0.00477879029, 0)
+Converted["_Run?"].Size = UDim2.new(0, 74, 0, 27)
+Converted["_Run?"].Name = "Run?"
+Converted["_Run?"].Parent = Converted["_cmd"]
+
+Converted["_"].Font = Enum.Font.SourceSans
+Converted["_"].Text = "[ / ]"
+Converted["_"].TextColor3 = Color3.fromRGB(0, 76.0000030696392, 255)
+Converted["_"].TextSize = 14
+Converted["_"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_"].BackgroundTransparency = 1
+Converted["_"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_"].BorderSizePixel = 0
+Converted["_"].Position = UDim2.new(-0.389484316, 0, 0.0322582088, 0)
+Converted["_"].Size = UDim2.new(0, 27, 0, 27)
+Converted["_"].Name = ""
+Converted["_"].Parent = Converted["_Run?"]
+
+Converted["_answer"].Font = Enum.Font.SourceSans
+Converted["_answer"].Text = ""
+Converted["_answer"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_answer"].TextSize = 14
+Converted["_answer"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_answer"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_answer"].BackgroundTransparency = 1
+Converted["_answer"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_answer"].BorderSizePixel = 0
+Converted["_answer"].Position = UDim2.new(0.0549364015, 0, 0.140382499, 0)
+Converted["_answer"].Size = UDim2.new(0, 160, 0, 27)
+Converted["_answer"].Name = "answer"
+Converted["_answer"].Parent = Converted["_cmd"]
+
+Converted["_1"].Font = Enum.Font.SourceSans
+Converted["_1"].Text = "[ = ]"
+Converted["_1"].TextColor3 = Color3.fromRGB(0, 255, 0)
+Converted["_1"].TextSize = 14
+Converted["_1"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_1"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_1"].BackgroundTransparency = 1
+Converted["_1"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_1"].BorderSizePixel = 0
+Converted["_1"].Position = UDim2.new(-0.175970837, 0, -0.00477882661, 0)
+Converted["_1"].Size = UDim2.new(0, 27, 0, 27)
+Converted["_1"].Name = ""
+Converted["_1"].Parent = Converted["_answer"]
+
+Converted["_yes"].Font = Enum.Font.SourceSans
+Converted["_yes"].Text = "Yes"
+Converted["_yes"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_yes"].TextSize = 14
+Converted["_yes"].BackgroundColor3 = Color3.fromRGB(19.0000007674098, 19.0000007674098, 19.0000007674098)
+Converted["_yes"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_yes"].BorderSizePixel = 0
+Converted["_yes"].Position = UDim2.new(0, 0, 0.185185179, 0)
+Converted["_yes"].Size = UDim2.new(0, 74, 0, 18)
+Converted["_yes"].Name = "yes"
+Converted["_yes"].Parent = Converted["_answer"]
+
+Converted["_UIStroke1"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke1"].Color = Color3.fromRGB(0, 255, 17.00000088661909)
+Converted["_UIStroke1"].Parent = Converted["_yes"]
+
+Converted["_nah"].Font = Enum.Font.SourceSans
+Converted["_nah"].Text = "No"
+Converted["_nah"].TextColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_nah"].TextSize = 14
+Converted["_nah"].BackgroundColor3 = Color3.fromRGB(19.0000007674098, 19.0000007674098, 19.0000007674098)
+Converted["_nah"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_nah"].BorderSizePixel = 0
+Converted["_nah"].Position = UDim2.new(0.571114719, 0, 0.185185179, 0)
+Converted["_nah"].Size = UDim2.new(0, 74, 0, 18)
+Converted["_nah"].Name = "nah"
+Converted["_nah"].Parent = Converted["_answer"]
+
+Converted["_UIStroke2"].ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+Converted["_UIStroke2"].Color = Color3.fromRGB(0, 255, 17.00000088661909)
+Converted["_UIStroke2"].Parent = Converted["_nah"]
+
+Converted["_Status"].Font = Enum.Font.SourceSans
+Converted["_Status"].Text = " Run script..."
+Converted["_Status"].TextColor3 = Color3.fromRGB(0, 255, 0)
+Converted["_Status"].TextSize = 14
+Converted["_Status"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_Status"].BackgroundColor3 = Color3.fromRGB(0, 255, 0)
+Converted["_Status"].BackgroundTransparency = 1
+Converted["_Status"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_Status"].BorderSizePixel = 0
+Converted["_Status"].Position = UDim2.new(0.0549364015, 0, 0.28016746, 0)
+Converted["_Status"].Size = UDim2.new(0, 74, 0, 27)
+Converted["_Status"].Name = "Status"
+Converted["_Status"].Parent = Converted["_cmd"]
+
+Converted["_2"].Font = Enum.Font.SourceSans
+Converted["_2"].Text = "[ / ]"
+Converted["_2"].TextColor3 = Color3.fromRGB(0, 76.0000030696392, 255)
+Converted["_2"].TextSize = 14
+Converted["_2"].TextXAlignment = Enum.TextXAlignment.Left
+Converted["_2"].BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+Converted["_2"].BackgroundTransparency = 1
+Converted["_2"].BorderColor3 = Color3.fromRGB(0, 0, 0)
+Converted["_2"].BorderSizePixel = 0
+Converted["_2"].Position = UDim2.new(-0.389484316, 0, 0.0322582088, 0)
+Converted["_2"].Size = UDim2.new(0, 27, 0, 27)
+Converted["_2"].Name = ""
+Converted["_2"].Parent = Converted["_Status"]
+
+-- Fake Module Scripts:
+
+local fake_module_scripts = {}
+
+
+-- Fake Local Scripts:
+
+local function ERQYTB_fake_script() -- Fake Script: StarterGui.unzip.data
+    local script = Instance.new("LocalScript")
+    script.Name = "data"
+    script.Parent = Converted["_unzip"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	_G.M1 = false
+	_G.M2 = false
+	_G.M3 = false
+	_G.mx = 0.4
+end
+local function BAATPH_fake_script() -- Fake Script: StarterGui.unzip.shadow
+    local script = Instance.new("LocalScript")
+    script.Name = "shadow"
+    script.Parent = Converted["_unzip"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	_G.mx = 0.4
+	while wait(0.1) do
+		if _G.M3 == true then
+			_G.mx = _G.mx + 0.1
+		end 
+	end
+end
+local function SZRWC_fake_script() -- Fake Script: StarterGui.unzip.Frame.startup
+    local script = Instance.new("LocalScript")
+    script.Name = "startup"
+    script.Parent = Converted["_Frame"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local TweenService = game:GetService("TweenService")
+	local gui = script.Parent
+	
+	local startX = 0.8  
+	local startY = -0.5 
+	
+	gui.Size = UDim2.new(0, 0, 0, 0)
+	gui.Position = UDim2.new(startX, 0, startY, 0)
+	gui.Visible = true
+	
+	if gui:IsA("Frame") then
+		gui.BackgroundTransparency = 1
+	elseif gui:IsA("TextLabel") or gui:IsA("TextButton") then
+		gui.TextTransparency = 1
+		gui.BackgroundTransparency = 1
+	elseif gui:IsA("ImageLabel") or gui:IsA("ImageButton") then
+		gui.ImageTransparency = 1
+	end
+	
+	local tweenInfo = TweenInfo.new(
+		0.7,
+		Enum.EasingStyle.Back, 
+		Enum.EasingDirection.Out
+	)
+	
+	local goal = {
+		Position = UDim2.new(0.366, 0, 0.367, 0),
+		Size = UDim2.new(0, 514, 0, 186)
+	}
+	
+	if gui:IsA("Frame") then
+		goal.BackgroundTransparency = 0.7
+	elseif gui:IsA("TextLabel") or gui:IsA("TextButton") then
+		goal.TextTransparency = 0
+		goal.BackgroundTransparency = 0
+	elseif gui:IsA("ImageLabel") or gui:IsA("ImageButton") then
+		goal.ImageTransparency = 0
+	end
+	
+	local tween = TweenService:Create(gui, tweenInfo, goal)
+	tween:Play()
+	
+end
+local function JCEK_fake_script() -- Fake Script: StarterGui.unzip.Frame.UIStroke.UIGradient.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_UIGradient"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	while wait() do
+		script.Parent.Rotation += 10
+	end
+	
+	local p = [[
+	 __  __     __   __     ______     __     ______  
+	/\ \/\ \   /\ "-.\ \   /\___  \   /\ \   /\  == \ 
+	\ \ \_\ \  \ \ \-.  \  \/_/  /__  \ \ \  \ \  _-/ 
+	 \ \_____\  \ \_\\"\_\   /\_____\  \ \_\  \ \_\   
+	  \/_____/   \/_/ \/_/   \/_____/   \/_/   \/_/   
+	                                                  
+	
+	
+	]]
+	print(p)
+end
+local function PKNAL_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.Run?.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_Run?"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	script.Parent.Text = ""
+	
+	wait(1)
+	local textLabel = script.Parent
+	local fullText = "owner not found you wanna run anyways?"
+	local delayTime = 0.05
+	
+	local function typeWriter(text)
+		textLabel.Text = ""
+		for i = 1, #text do
+			textLabel.Text = string.sub(text, 1, i)
+			wait(delayTime)
+		end
+	end
+	
+	while true do
+		typeWriter(fullText)
+		wait(1)
+		_G.M1 = true
+		return
+	end
+	
+end
+local function MMAI_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.Run?..LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local textLabel = script.Parent
+	local fullText = "[ / ]"  
+	local delayTime = 0.05    
+	
+	local function typeWriter(text)
+		textLabel.Text = ""
+		for i = 1, #text do
+			textLabel.Text = string.sub(text, 1, i)
+			wait(delayTime)
+		end
+	end
+	
+	while true do
+		typeWriter(fullText)
+		wait(1)
+		return
+	end
+	
+end
+local function OCTENJ_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_answer"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	script.Parent.Visible = false
+	while wait(0.1) do 
+		if _G.M1 == true then
+			script.Parent.Visible = true
+		end
+		end
+end
+local function LTSNF_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer..LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_1"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	while wait(0.1) do 
+	if _G.M1 == true then
+	
+	local textLabel = script.Parent
+	local fullText = "[ = ]"  
+	local delayTime = 0.05    
+	
+	local function typeWriter(text)
+		textLabel.Text = ""
+		for i = 1, #text do
+			textLabel.Text = string.sub(text, 1, i)
+			wait(delayTime)
+		end
+	end
+	
+	while true do
+		typeWriter(fullText)
+		wait(1)
+		return
+	end
+		
+	else
+		
+		end
+		end
+end
+local function QAOPLZH_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer.yes.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_yes"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	
+	script.Parent.Visible = false
+	while wait(0.1) do
+	if _G.M1 == true then
+			wait(1)
+			script.Parent.Visible = true
+	script.Parent.MouseButton1Up:Connect(function()
+				_G.M2 = true
+				pcall(function()
+					script.Parent.Parent.nah:Destroy()
+					-- script here
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+					
+		
+				end)
+		end)
+	end
+	end
+end
+local function SDYGZFN_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer.yes.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_yes"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local button = script.Parent
+	
+	button.MouseEnter:Connect(function()
+		button.Transparency = 0.7
+	end)
+	
+	button.MouseLeave:Connect(function()
+		button.Transparency = 0
+	end)
+	
+end
+local function GYGFVQ_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer.nah.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_nah"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local button = script.Parent
+	local TweenService = game:GetService("TweenService")
+	
+	button.Visible = false
+	
+	while task.wait(0.1) do
+		if _G.M1 == true then
+			task.wait(1.2)
+			button.Visible = true
+	
+			button.MouseButton1Up:Connect(function()
+				local gui = button.Parent.Parent.Parent.Parent
+	
+				for _, obj in ipairs(gui:GetDescendants()) do
+					if obj:IsA("ImageLabel") or obj:IsA("ImageButton") or obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("Frame") then
+						local tween = TweenService:Create(
+							obj,
+							TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+							{Transparency = 1}
+						)
+						tween:Play()
+	
+						if obj:IsA("TextLabel") or obj:IsA("TextButton") then
+							local textTween = TweenService:Create(
+								obj,
+								TweenInfo.new(0.5, Enum.EasingStyle.Quad, Enum.EasingDirection.Out),
+								{TextTransparency = 1}
+							)
+							textTween:Play()
+						end
+					end
+				end
+	
+				task.wait(0.5)
+				gui:Destroy()
+                return
+			end)
+		end
+	end
+	
+end
+local function HUPFEN_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.answer.nah.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_nah"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local button = script.Parent
+	
+	button.MouseEnter:Connect(function()
+		button.Transparency = 0.7
+	end)
+	
+	button.MouseLeave:Connect(function()
+		button.Transparency = 0
+	end)
+	
+end
+local function LIPD_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.Status.LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_Status"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	local TweenService = game:GetService("TweenService")
+	local textLabel = script.Parent
+	textLabel.Text = ""
+	
+	
+	repeat task.wait(0.1) until _G.M2 == true
+	task.wait(1)
+	
+	local fullText = "Run script..."
+	
+	for i = 1, #fullText do
+		textLabel.Text = string.sub(fullText, 1, i)
+		task.wait(0.05)
+	end
+	
+	task.wait(1)
+	
+	local frame = textLabel.Parent.Parent
+	local uiStroke = frame:FindFirstChild("UIStroke")
+	
+	local fadeObjects = {}
+	table.insert(fadeObjects, frame)
+	table.insert(fadeObjects, textLabel)
+	if uiStroke then table.insert(fadeObjects, uiStroke) end
+	
+	for _, obj in ipairs(frame:GetDescendants()) do
+		if obj:IsA("TextLabel") or obj:IsA("TextButton") or obj:IsA("ImageLabel") or obj:IsA("ImageButton") or obj:IsA("Frame") then
+			table.insert(fadeObjects, obj)
+		end
+	end
+	
+	for _, obj in ipairs(fadeObjects) do
+		local goal = {}
+	
+		if obj:IsA("Frame") then
+			goal.BackgroundTransparency = 1
+		elseif obj:IsA("TextLabel") or obj:IsA("TextButton") then
+			goal.TextTransparency = 1
+			goal.BackgroundTransparency = 1
+		elseif obj:IsA("ImageLabel") or obj:IsA("ImageButton") then
+			goal.ImageTransparency = 1
+		end
+	
+		local tween = TweenService:Create(obj, TweenInfo.new(1, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), goal)
+		tween:Play()
+	end
+	
+	task.wait(1)
+	
+	frame.Parent:Destroy()
+	
+end
+local function FNHKWTG_fake_script() -- Fake Script: StarterGui.unzip.Frame.cmd.Status..LocalScript
+    local script = Instance.new("LocalScript")
+    script.Name = "LocalScript"
+    script.Parent = Converted["_2"]
+    local req = require
+    local require = function(obj)
+        local fake = fake_module_scripts[obj]
+        if fake then
+            return fake()
+        end
+        return req(obj)
+    end
+
+	script.Parent.Text = ""
+	while wait(0.1) do
+		if _G.M2 == true then
+	local textLabel = script.Parent
+	local fullText = "[ / ]"  
+	local delayTime = 0.05    
+	
+	local function typeWriter(text)
+		textLabel.Text = ""
+		for i = 1, #text do
+			textLabel.Text = string.sub(text, 1, i)
+			wait(delayTime)
+		end
+	end
+	
+	while true do
+		typeWriter(fullText)
+		wait(1)
+		return
+	end
+			
+		end
+		
+		end
+end
+
+coroutine.wrap(ERQYTB_fake_script)()
+coroutine.wrap(BAATPH_fake_script)()
+coroutine.wrap(SZRWC_fake_script)()
+coroutine.wrap(JCEK_fake_script)()
+coroutine.wrap(PKNAL_fake_script)()
+coroutine.wrap(MMAI_fake_script)()
+coroutine.wrap(OCTENJ_fake_script)()
+coroutine.wrap(LTSNF_fake_script)()
+coroutine.wrap(QAOPLZH_fake_script)()
+coroutine.wrap(SDYGZFN_fake_script)()
+coroutine.wrap(GYGFVQ_fake_script)()
+coroutine.wrap(HUPFEN_fake_script)()
+coroutine.wrap(LIPD_fake_script)()
+coroutine.wrap(FNHKWTG_fake_script)()
